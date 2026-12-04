@@ -1,3 +1,9 @@
+## [1.5.0](https://github.com/Freeman022026/rustore-privacy-patches/compare/v1.4.0...v1.5.0) (2026-12-04)
+
+### ✨ New Features
+
+* **RuStore:** support RuStore 1.116.0.1 ([efd5864](https://github.com/Freeman022026/rustore-privacy-patches/commit/efd5864512237e8ff363f29976a110538b2fbd8e))
+
 ## [1.4.0](https://github.com/Freeman022026/rustore-privacy-patches/compare/v1.3.0...v1.4.0) (2026-11-14)
 
 - Added RuStore 1.114.0.3 support.
